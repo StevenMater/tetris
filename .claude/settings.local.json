@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat dist/index.js)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
